@@ -1,0 +1,17 @@
+{
+  "name": "crud_sqlite",
+  "version": "1.0.0",
+  "description": "estudo de um CRUD utilizando Node.js com Express e SQLite",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.1.0",
+    "sqlite3": "^5.1.7"
+  }
+}
